@@ -14,6 +14,10 @@
            fetch="https://gitlab.com/"
            revision="seventeen-qpr2" />
 
+  <remote  name="fiqri-gh"
+           fetch="https://github.com/fiqri19102002"
+           revision="refs/heads/seventeen-qpr2" />
+
   <default revision="refs/tags/android-17.0.0_r2"
            remote="aosp"
            sync-j="4" />
@@ -1130,5 +1134,6 @@
   <include name="snippets/remove.xml" />
   <include name="snippets/lineage.xml" />
   <include name="snippets/pixelos.xml" />
+  <include name="snippets/forked.xml" />
 
 </manifest>
